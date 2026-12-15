@@ -1,0 +1,357 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Geist Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-serif: "Newsreader Variable", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --font-mono: "Geist Mono Variable", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+
+  --color-paper: #f4f0e6;
+  --color-paper-2: #ebe5d8;
+  --color-paper-3: #fbf9f4;
+  --color-ink: #191814;
+  --color-ink-soft: #59554b;
+  --color-line: #d8d0c1;
+  --color-flame: #e2542b;
+  --color-flame-dark: #bb3b16;
+  --color-moss: #3d6b4f;
+  --color-gold: #b97d22;
+  --color-sky: #c7d7ee;
+
+  --shadow-paper: 0 24px 70px -38px rgba(25, 24, 20, 0.45);
+  --shadow-lift: 0 14px 34px -22px rgba(25, 24, 20, 0.4);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--color-paper);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='.055'/%3E%3C/svg%3E");
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-feature-settings: "ss01" on, "cv11" on;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background: var(--color-flame);
+    color: #fff;
+  }
+
+  button,
+  a,
+  input,
+  textarea,
+  select {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  img,
+  svg {
+    display: block;
+  }
+
+  textarea {
+    field-sizing: content;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .text-pretty {
+    text-wrap: pretty;
+  }
+
+  .blueprint-grid {
+    background-color: #eee9dd;
+    background-image:
+      linear-gradient(to right, rgba(25, 24, 20, 0.055) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(25, 24, 20, 0.055) 1px, transparent 1px);
+    background-size: 26px 26px;
+  }
+
+  .dot-grid {
+    background-image: radial-gradient(rgba(244, 240, 230, 0.14) 1px, transparent 1px);
+    background-size: 18px 18px;
+  }
+
+  .noise-dark {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='.11'/%3E%3C/svg%3E");
+  }
+
+  .thin-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(25, 24, 20, 0.25) transparent;
+  }
+
+  .thin-scrollbar::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  .thin-scrollbar::-webkit-scrollbar-thumb {
+    background: rgba(25, 24, 20, 0.22);
+    border-radius: 999px;
+  }
+
+  .dark-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(244, 240, 230, 0.24) transparent;
+  }
+
+  .dark-scrollbar::-webkit-scrollbar {
+    width: 9px;
+    height: 9px;
+  }
+
+  .dark-scrollbar::-webkit-scrollbar-thumb {
+    background: rgba(244, 240, 230, 0.22);
+    border-radius: 999px;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* -------------------------------------------------------------------------- */
+/* Progress                                                                   */
+/* -------------------------------------------------------------------------- */
+
+.progress-indeterminate {
+  position: relative;
+  overflow: hidden;
+}
+
+.progress-indeterminate::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 42%;
+  background: linear-gradient(90deg, transparent, var(--color-flame), transparent);
+  animation: indeterminate 1.3s ease-in-out infinite;
+}
+
+@keyframes indeterminate {
+  0% {
+    transform: translateX(-130%);
+  }
+  100% {
+    transform: translateX(340%);
+  }
+}
+
+.stream-cursor::after {
+  content: "▍";
+  margin-left: 1px;
+  animation: blink 1s steps(2, start) infinite;
+  color: var(--color-flame);
+}
+
+@keyframes blink {
+  to {
+    visibility: hidden;
+  }
+}
+
+.shimmer-text {
+  background: linear-gradient(
+    100deg,
+    rgba(244, 240, 230, 0.35) 20%,
+    rgba(244, 240, 230, 0.95) 45%,
+    rgba(244, 240, 230, 0.35) 70%
+  );
+  background-size: 220% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmer 2.2s linear infinite;
+}
+
+@keyframes shimmer {
+  to {
+    background-position: -220% 0;
+  }
+}
+
+.rise-in {
+  animation: rise-in 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fade-in 0.25s ease-out both;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* -------------------------------------------------------------------------- */
+/* Radix Dialog and sheet animations                                          */
+/* -------------------------------------------------------------------------- */
+
+.dialog-overlay[data-state="open"] {
+  animation: overlay-in 0.18s ease-out both;
+}
+
+.dialog-overlay[data-state="closed"] {
+  animation: overlay-out 0.14s ease-in both;
+}
+
+@keyframes overlay-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes overlay-out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+.dialog-content[data-state="open"] {
+  animation: dialog-in 0.22s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.dialog-content[data-state="closed"] {
+  animation: dialog-out 0.14s ease-in both;
+}
+
+@keyframes dialog-in {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -48%) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+@keyframes dialog-out {
+  from {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: translate(-50%, -49%) scale(0.98);
+  }
+}
+
+.sheet-content[data-state="open"] {
+  animation: sheet-in 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.sheet-content[data-state="closed"] {
+  animation: sheet-out 0.18s ease-in both;
+}
+
+@keyframes sheet-in {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes sheet-out {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(100%);
+  }
+}
+
+/* -------------------------------------------------------------------------- */
+/* Code viewer                                                                */
+/* -------------------------------------------------------------------------- */
+
+.code-lines {
+  counter-reset: line;
+}
+
+.code-lines li {
+  display: flex;
+  min-width: max-content;
+}
+
+.code-lines li::before {
+  counter-increment: line;
+  content: counter(line);
+  flex: 0 0 auto;
+  width: 3.25rem;
+  padding-right: 1rem;
+  text-align: right;
+  color: rgba(244, 240, 230, 0.28);
+  user-select: none;
+}
+
+.code-lines li > span {
+  white-space: pre;
+}
+
+@media (max-width: 640px) {
+  .code-lines li::before {
+    width: 2.5rem;
+    padding-right: 0.75rem;
+  }
+}
+
+/* Subtle noise overlay for dark sections */
+.stage-checker {
+  background-color: #e7e1d4;
+  background-image:
+    radial-gradient(rgba(25, 24, 20, 0.09) 0.8px, transparent 0.8px),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.4), transparent 55%);
+  background-size:
+    14px 14px,
+    100% 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

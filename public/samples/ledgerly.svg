@@ -1,0 +1,222 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1000" viewBox="0 0 1440 1000">
+  <defs>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4F7CF7" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#4F7CF7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="avatar" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F5B36B"/>
+      <stop offset="1" stop-color="#D9683A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="1000" fill="#F2F4F7"/>
+
+  <!-- Sidebar -->
+  <rect width="256" height="1000" fill="#101828"/>
+  <rect x="28" y="28" width="34" height="34" rx="10" fill="#4F7CF7"/>
+  <path d="M38 45l7-7 7 7M38 52h14" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="74" y="52" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">ledgerly</text>
+  <rect x="184" y="34" width="40" height="22" rx="11" fill="#23324F"/>
+  <text x="204" y="49" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#8FB0FF">PRO</text>
+
+  <text x="28" y="112" font-family="Helvetica, Arial, sans-serif" font-size="10" letter-spacing="1.4" font-weight="700" fill="#667085">WORKSPACE</text>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#98A2B3">
+    <rect x="16" y="128" width="224" height="44" rx="10" fill="#1D2939"/>
+    <rect x="16" y="128" width="4" height="44" rx="2" fill="#4F7CF7"/>
+    <rect x="34" y="142" width="16" height="16" rx="4" fill="none" stroke="#4F7CF7" stroke-width="2"/>
+    <path d="M38 150h8M38 154h5" stroke="#4F7CF7" stroke-width="2" stroke-linecap="round"/>
+    <text x="64" y="156" fill="#FFFFFF" font-weight="600">Overview</text>
+
+    <text x="34" y="212" fill="#98A2B3">Invoices</text>
+    <circle cx="176" cy="207" r="9" fill="#D92D20" opacity=".2"/>
+    <text x="176" y="211" text-anchor="middle" font-size="10" fill="#F97066" font-weight="700">8</text>
+    <text x="34" y="256" fill="#98A2B3">Expenses</text>
+    <text x="34" y="300" fill="#98A2B3">Customers</text>
+    <text x="34" y="344" fill="#98A2B3">Reports</text>
+    <text x="34" y="388" fill="#98A2B3">Accounts</text>
+    <text x="34" y="432" fill="#98A2B3">Settings</text>
+  </g>
+
+  <!-- Sidebar upgrade card -->
+  <rect x="20" y="720" width="216" height="148" rx="16" fill="#1D2939"/>
+  <circle cx="46" cy="748" r="12" fill="#4F7CF7" opacity=".2"/>
+  <path d="M42 748l3 3 6-7" stroke="#84ADFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="68" y="753" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Cash flow forecast</text>
+  <text x="36" y="780" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#98A2B3">See 90 days ahead with</text>
+  <text x="36" y="796" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#98A2B3">Ledgerly Pro.</text>
+  <rect x="36" y="816" width="96" height="32" rx="8" fill="#4F7CF7"/>
+  <text x="84" y="836" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#fff">Upgrade plan</text>
+
+  <!-- Sidebar profile -->
+  <line x1="20" y1="914" x2="236" y2="914" stroke="#1D2939"/>
+  <circle cx="42" cy="949" r="18" fill="url(#avatar)"/>
+  <text x="42" y="954" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#fff">AM</text>
+  <text x="70" y="946" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">Alex Morgan</text>
+  <text x="70" y="962" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#98A2B3">Finance lead</text>
+
+  <!-- Top bar -->
+  <rect x="256" y="0" width="1184" height="88" fill="#FFFFFF"/>
+  <line x1="256" y1="88" x2="1440" y2="88" stroke="#E4E7EC"/>
+  <text x="296" y="44" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#101828">Overview</text>
+  <text x="296" y="65" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#667085">Your business at a glance · 1–30 June 2026</text>
+  <rect x="898" y="24" width="248" height="40" rx="10" fill="#F9FAFB" stroke="#E4E7EC"/>
+  <circle cx="920" cy="43" r="6" fill="none" stroke="#98A2B3" stroke-width="1.8"/>
+  <path d="M925 48l5 5" stroke="#98A2B3" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="938" y="48" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#98A2B3">Search transactions…</text>
+  <rect x="1160" y="24" width="40" height="40" rx="10" fill="#F9FAFB" stroke="#E4E7EC"/>
+  <path d="M1180 49v-7a5 5 0 00-10 0v7l-2 2h14l-2-2Z" fill="none" stroke="#475467" stroke-width="1.7" stroke-linejoin="round"/>
+  <circle cx="1236" cy="44" r="18" fill="url(#avatar)"/>
+  <text x="1236" y="49" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#fff">AM</text>
+  <rect x="1272" y="24" width="132" height="40" rx="10" fill="#101828"/>
+  <text x="1338" y="49" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">+ New report</text>
+
+  <!-- KPI cards -->
+  <g font-family="Helvetica, Arial, sans-serif">
+    <rect x="296" y="116" width="262" height="124" rx="16" fill="#FFFFFF" stroke="#E4E7EC"/>
+    <text x="320" y="148" font-size="12" fill="#667085">Total revenue</text>
+    <text x="320" y="186" font-size="30" font-weight="700" fill="#101828">$84,230</text>
+    <rect x="320" y="200" width="64" height="22" rx="11" fill="#ECFDF3"/>
+    <text x="352" y="215" text-anchor="middle" font-size="11" font-weight="700" fill="#067647">+12.4%</text>
+    <text x="394" y="215" font-size="11" fill="#98A2B3">vs. May</text>
+    <rect x="508" y="132" width="32" height="32" rx="9" fill="#EEF4FF"/>
+    <path d="M517 152l5-7 5 4 5-8" stroke="#4F7CF7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="578" y="116" width="262" height="124" rx="16" fill="#FFFFFF" stroke="#E4E7EC"/>
+    <text x="602" y="148" font-size="12" fill="#667085">Outstanding</text>
+    <text x="602" y="186" font-size="30" font-weight="700" fill="#101828">$18,460</text>
+    <rect x="602" y="200" width="64" height="22" rx="11" fill="#FEF3F2"/>
+    <text x="634" y="215" text-anchor="middle" font-size="11" font-weight="700" fill="#B42318">-2.1%</text>
+    <text x="676" y="215" font-size="11" fill="#98A2B3">14 invoices</text>
+    <rect x="790" y="132" width="32" height="32" rx="9" fill="#FEF3F2"/>
+    <circle cx="806" cy="148" r="8" fill="none" stroke="#F97066" stroke-width="2"/>
+    <path d="M806 144v5l3 2" stroke="#F97066" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+    <rect x="860" y="116" width="262" height="124" rx="16" fill="#FFFFFF" stroke="#E4E7EC"/>
+    <text x="884" y="148" font-size="12" fill="#667085">Total expenses</text>
+    <text x="884" y="186" font-size="30" font-weight="700" fill="#101828">$41,902</text>
+    <rect x="884" y="200" width="64" height="22" rx="11" fill="#ECFDF3"/>
+    <text x="916" y="215" text-anchor="middle" font-size="11" font-weight="700" fill="#067647">+4.8%</text>
+    <text x="958" y="215" font-size="11" fill="#98A2B3">vs. May</text>
+    <rect x="1072" y="132" width="32" height="32" rx="9" fill="#FFFAEB"/>
+    <path d="M1088 139v9M1088 153v.5" stroke="#DC6803" stroke-width="2.4" stroke-linecap="round"/>
+
+    <rect x="1142" y="116" width="258" height="124" rx="16" fill="#101828"/>
+    <text x="1166" y="148" font-size="12" fill="#98A2B3">Net profit margin</text>
+    <text x="1166" y="186" font-size="30" font-weight="700" fill="#FFFFFF">50.2%</text>
+    <rect x="1166" y="200" width="76" height="22" rx="11" fill="#123B2A"/>
+    <text x="1204" y="215" text-anchor="middle" font-size="11" font-weight="700" fill="#6CE9A6">+3.6 pts</text>
+    <text x="1254" y="215" font-size="11" fill="#98A2B3">healthy</text>
+  </g>
+
+  <!-- Chart card -->
+  <rect x="296" y="264" width="704" height="352" rx="16" fill="#FFFFFF" stroke="#E4E7EC"/>
+  <text x="320" y="300" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#101828">Revenue over time</text>
+  <text x="320" y="320" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#667085">Monthly revenue compared with last year</text>
+  <circle cx="782" cy="302" r="4" fill="#4F7CF7"/>
+  <text x="792" y="306" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#475467">2026</text>
+  <circle cx="858" cy="302" r="4" fill="#D0D5DD"/>
+  <text x="868" y="306" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#475467">2025</text>
+  <rect x="920" y="284" width="60" height="30" rx="8" fill="#F9FAFB" stroke="#E4E7EC"/>
+  <text x="950" y="303" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#475467">6 months</text>
+
+  <!-- grid -->
+  <g stroke="#F2F4F7" stroke-width="1">
+    <line x1="330" y1="360" x2="968" y2="360"/>
+    <line x1="330" y1="410" x2="968" y2="410"/>
+    <line x1="330" y1="460" x2="968" y2="460"/>
+    <line x1="330" y1="510" x2="968" y2="510"/>
+    <line x1="330" y1="560" x2="968" y2="560"/>
+  </g>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#98A2B3">
+    <text x="320" y="364" text-anchor="end">$20k</text>
+    <text x="320" y="414" text-anchor="end">$15k</text>
+    <text x="320" y="464" text-anchor="end">$10k</text>
+    <text x="320" y="514" text-anchor="end">$5k</text>
+    <text x="320" y="564" text-anchor="end">$0</text>
+  </g>
+  <!-- last year -->
+  <polyline points="356,512 474,492 592,500 710,466 828,470 946,438" fill="none" stroke="#D0D5DD" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+  <!-- area -->
+  <path d="M356 500 C390 486 438 460 474 468 C510 476 556 446 592 438 C628 430 674 420 710 404 C746 388 792 398 828 372 C864 346 910 360 946 334 L946 560 L356 560 Z" fill="url(#area)"/>
+  <path d="M356 500 C390 486 438 460 474 468 C510 476 556 446 592 438 C628 430 674 420 710 404 C746 388 792 398 828 372 C864 346 910 360 946 334" fill="none" stroke="#4F7CF7" stroke-width="3.5" stroke-linecap="round"/>
+  <g fill="#FFFFFF" stroke="#4F7CF7" stroke-width="3">
+    <circle cx="356" cy="500" r="5"/>
+    <circle cx="474" cy="468" r="5"/>
+    <circle cx="592" cy="438" r="5"/>
+    <circle cx="710" cy="404" r="5"/>
+    <circle cx="828" cy="372" r="5"/>
+    <circle cx="946" cy="334" r="6"/>
+  </g>
+  <!-- highlight tooltip -->
+  <line x1="946" y1="334" x2="946" y2="560" stroke="#4F7CF7" stroke-width="1" stroke-dasharray="3 4" opacity=".5"/>
+  <rect x="868" y="270" width="102" height="42" rx="10" fill="#101828"/>
+  <text x="880" y="288" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#98A2B3">JUN 2026</text>
+  <text x="880" y="303" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">$18,240</text>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#98A2B3" text-anchor="middle">
+    <text x="356" y="592">Jan</text><text x="474" y="592">Feb</text><text x="592" y="592">Mar</text><text x="710" y="592">Apr</text><text x="828" y="592">May</text><text x="946" y="592">Jun</text>
+  </g>
+
+  <!-- Donut card -->
+  <rect x="1020" y="264" width="380" height="352" rx="16" fill="#FFFFFF" stroke="#E4E7EC"/>
+  <text x="1044" y="300" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#101828">Spending by category</text>
+  <text x="1044" y="320" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#667085">Where the money went in June</text>
+  <g transform="translate(1172 438)">
+    <circle r="82" fill="none" stroke="#F2F4F7" stroke-width="26"/>
+    <circle r="82" fill="none" stroke="#4F7CF7" stroke-width="26" stroke-dasharray="190 325" transform="rotate(-90)"/>
+    <circle r="82" fill="none" stroke="#7A5AF8" stroke-width="26" stroke-dasharray="118 397" stroke-dashoffset="-195" transform="rotate(-90)"/>
+    <circle r="82" fill="none" stroke="#12B76A" stroke-width="26" stroke-dasharray="78 437" stroke-dashoffset="-318" transform="rotate(-90)"/>
+    <circle r="82" fill="none" stroke="#F79009" stroke-width="26" stroke-dasharray="42 473" stroke-dashoffset="-400" transform="rotate(-90)"/>
+    <text y="-2" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#667085">Total spent</text>
+    <text y="24" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#101828">$41.9k</text>
+  </g>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#475467">
+    <circle cx="1052" cy="356" r="5" fill="#4F7CF7"/><text x="1066" y="360">Payroll</text><text x="1376" y="360" text-anchor="end" font-weight="700" fill="#101828">46%</text>
+    <circle cx="1052" cy="520" r="5" fill="#7A5AF8"/><text x="1066" y="524">Software</text><text x="1376" y="524" text-anchor="end" font-weight="700" fill="#101828">29%</text>
+    <circle cx="1052" cy="554" r="5" fill="#12B76A"/><text x="1066" y="558">Marketing</text><text x="1376" y="558" text-anchor="end" font-weight="700" fill="#101828">19%</text>
+    <circle cx="1052" cy="588" r="5" fill="#F79009"/><text x="1066" y="592">Other</text><text x="1376" y="592" text-anchor="end" font-weight="700" fill="#101828">6%</text>
+  </g>
+
+  <!-- Transactions table -->
+  <rect x="296" y="640" width="1104" height="320" rx="16" fill="#FFFFFF" stroke="#E4E7EC"/>
+  <text x="320" y="678" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#101828">Recent transactions</text>
+  <text x="320" y="698" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#667085">Latest activity across all connected accounts</text>
+  <text x="1376" y="684" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#4F7CF7">View all →</text>
+  <rect x="316" y="718" width="1064" height="34" rx="8" fill="#F9FAFB"/>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="10" letter-spacing=".8" font-weight="700" fill="#667085">
+    <text x="334" y="739">DATE</text><text x="454" y="739">DESCRIPTION</text><text x="824" y="739">CATEGORY</text><text x="1012" y="739">STATUS</text><text x="1358" y="739" text-anchor="end">AMOUNT</text>
+  </g>
+  <!-- rows -->
+  <g font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#101828">
+    <line x1="316" y1="798" x2="1380" y2="798" stroke="#F2F4F7"/>
+    <text x="334" y="774" fill="#667085" font-size="12">Jun 28</text>
+    <rect x="454" y="759" width="28" height="28" rx="8" fill="#EEF4FF"/><path d="M462 773l5-6 5 6" stroke="#4F7CF7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="494" y="778" font-weight="600">Stripe payout</text>
+    <rect x="824" y="757" width="78" height="24" rx="12" fill="#F2F4F7"/><text x="863" y="773" text-anchor="middle" font-size="11" fill="#475467">Revenue</text>
+    <rect x="1012" y="757" width="88" height="24" rx="12" fill="#ECFDF3"/><text x="1056" y="773" text-anchor="middle" font-size="11" font-weight="600" fill="#067647">Completed</text>
+    <text x="1358" y="778" text-anchor="end" font-weight="700" fill="#067647">+$12,480.00</text>
+
+    <line x1="316" y1="853" x2="1380" y2="853" stroke="#F2F4F7"/>
+    <text x="334" y="830" fill="#667085" font-size="12">Jun 27</text>
+    <rect x="454" y="815" width="28" height="28" rx="8" fill="#F4F3FF"/><rect x="463" y="823" width="10" height="12" rx="2" stroke="#7A5AF8" stroke-width="1.8" fill="none"/>
+    <text x="494" y="834" font-weight="600">Figma · annual team plan</text>
+    <rect x="824" y="813" width="78" height="24" rx="12" fill="#F2F4F7"/><text x="863" y="829" text-anchor="middle" font-size="11" fill="#475467">Software</text>
+    <rect x="1012" y="813" width="88" height="24" rx="12" fill="#ECFDF3"/><text x="1056" y="829" text-anchor="middle" font-size="11" font-weight="600" fill="#067647">Completed</text>
+    <text x="1358" y="834" text-anchor="end" font-weight="700">-$1,440.00</text>
+
+    <line x1="316" y1="908" x2="1380" y2="908" stroke="#F2F4F7"/>
+    <text x="334" y="885" fill="#667085" font-size="12">Jun 26</text>
+    <rect x="454" y="870" width="28" height="28" rx="8" fill="#FFFAEB"/><circle cx="468" cy="884" r="6" stroke="#F79009" stroke-width="1.8" fill="none"/><path d="M468 881v3l2 1.5" stroke="#F79009" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+    <text x="494" y="889" font-weight="600">Northwind Studio · invoice #2041</text>
+    <rect x="824" y="868" width="78" height="24" rx="12" fill="#F2F4F7"/><text x="863" y="884" text-anchor="middle" font-size="11" fill="#475467">Contractors</text>
+    <rect x="1012" y="868" width="70" height="24" rx="12" fill="#FFFAEB"/><text x="1047" y="884" text-anchor="middle" font-size="11" font-weight="600" fill="#B54708">Pending</text>
+    <text x="1358" y="889" text-anchor="end" font-weight="700">-$4,200.00</text>
+
+    <line x1="316" y1="944" x2="1380" y2="944" stroke="#F2F4F7" opacity="0"/>
+    <text x="334" y="931" fill="#667085" font-size="12">Jun 25</text>
+    <rect x="454" y="920" width="28" height="28" rx="8" fill="#ECFDF3"/><path d="M462 934l4 4 8-9" stroke="#12B76A" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="494" y="938" font-weight="600">Acme Inc. · invoice #2040</text>
+    <rect x="824" y="918" width="78" height="24" rx="12" fill="#F2F4F7"/><text x="863" y="934" text-anchor="middle" font-size="11" fill="#475467">Revenue</text>
+    <rect x="1012" y="918" width="88" height="24" rx="12" fill="#ECFDF3"/><text x="1056" y="934" text-anchor="middle" font-size="11" font-weight="600" fill="#067647">Completed</text>
+    <text x="1358" y="938" text-anchor="end" font-weight="700" fill="#067647">+$8,900.00</text>
+  </g>
+</svg>

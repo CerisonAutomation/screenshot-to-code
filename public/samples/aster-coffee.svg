@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1000" viewBox="0 0 1440 1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EDE2D1"/>
+    </linearGradient>
+    <linearGradient id="art" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E4CFB2"/>
+      <stop offset="1" stop-color="#C9A77F"/>
+    </linearGradient>
+    <linearGradient id="pack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#28503F"/>
+      <stop offset="1" stop-color="#173527"/>
+    </linearGradient>
+    <pattern id="beans" width="64" height="64" patternUnits="userSpaceOnUse">
+      <ellipse cx="16" cy="20" rx="10" ry="6" fill="#6E4A2C" opacity=".22" transform="rotate(-28 16 20)"/>
+      <path d="M9 22c5-4 9-4 14-5" stroke="#3B2412" stroke-width="1.2" opacity=".35" fill="none"/>
+      <ellipse cx="46" cy="48" rx="10" ry="6" fill="#6E4A2C" opacity=".2" transform="rotate(24 46 48)"/>
+    </pattern>
+  </defs>
+
+  <rect width="1440" height="1000" fill="url(#bg)"/>
+
+  <!-- Header -->
+  <text x="64" y="62" font-family="Georgia, 'Times New Roman', serif" font-size="30" letter-spacing="5" fill="#214536" font-weight="700">ASTER</text>
+  <text x="192" y="60" font-family="Helvetica, Arial, sans-serif" font-size="11" letter-spacing="2.4" fill="#8E6E4E">COFFEE ROASTERS</text>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#33463C">
+    <text x="690" y="59">Shop</text>
+    <text x="766" y="59">Our roast</text>
+    <text x="872" y="59">Journal</text>
+    <text x="966" y="59">Stores</text>
+  </g>
+  <rect x="1164" y="28" width="220" height="46" rx="23" fill="#214536"/>
+  <text x="1274" y="56" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#F4EDE1">Start a subscription</text>
+  <line x1="64" y1="98" x2="1376" y2="98" stroke="#D5C7B3" stroke-width="1"/>
+
+  <!-- Hero copy -->
+  <circle cx="71" cy="154" r="5" fill="#D9683A"/>
+  <text x="86" y="158" font-family="Helvetica, Arial, sans-serif" font-size="12" letter-spacing="2.4" font-weight="700" fill="#B4532B">SMALL-BATCH · ROASTED IN OREGON</text>
+  <text x="64" y="276" font-family="Georgia, 'Times New Roman', serif" font-size="92" letter-spacing="-2" fill="#214536">Slow mornings,</text>
+  <text x="64" y="364" font-family="Georgia, 'Times New Roman', serif" font-size="92" letter-spacing="-2" font-style="italic" fill="#C35A30">roasted right.</text>
+  <text x="68" y="424" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#4C5A50">Single-origin beans, roasted to order every Tuesday.</text>
+  <text x="68" y="454" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#4C5A50">Delivered fresh to your door. Pause or skip anytime.</text>
+  <rect x="66" y="496" width="188" height="54" rx="8" fill="#214536"/>
+  <text x="160" y="529" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F4EDE1">Build your box</text>
+  <text x="276" y="529" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#214536" text-decoration="underline">Explore the roasts →</text>
+
+  <!-- Stats -->
+  <line x1="68" y1="618" x2="700" y2="618" stroke="#D5C7B3"/>
+  <g font-family="Helvetica, Arial, sans-serif">
+    <text x="68" y="662" font-family="Georgia, 'Times New Roman', serif" font-size="38" fill="#214536">12</text>
+    <text x="68" y="686" font-size="12" letter-spacing="1.2" fill="#7A7669">FARMS WE BUY FROM</text>
+    <text x="268" y="662" font-family="Georgia, 'Times New Roman', serif" font-size="38" fill="#214536">48h</text>
+    <text x="268" y="686" font-size="12" letter-spacing="1.2" fill="#7A7669">FROM ROAST TO PORCH</text>
+    <text x="478" y="662" font-family="Georgia, 'Times New Roman', serif" font-size="38" fill="#214536">4.9</text>
+    <text x="548" y="660" font-size="18" fill="#D9683A">★★★★★</text>
+    <text x="478" y="686" font-size="12" letter-spacing="1.2" fill="#7A7669">FROM 2,100 CUPS</text>
+  </g>
+
+  <!-- Product art panel -->
+  <rect x="820" y="140" width="556" height="636" rx="30" fill="url(#art)"/>
+  <rect x="820" y="140" width="556" height="636" rx="30" fill="url(#beans)"/>
+  <circle cx="1100" cy="442" r="226" fill="#214536" opacity=".1"/>
+  <path d="M930 236c74-58 148-66 222-24" stroke="#F9F2E6" stroke-width="3" fill="none" stroke-linecap="round" opacity=".55"/>
+  <path d="M1268 676c-88 44-172 46-252 6" stroke="#173527" stroke-width="3" fill="none" stroke-linecap="round" opacity=".3"/>
+
+  <!-- Coffee bag -->
+  <g transform="translate(1002 236)">
+    <ellipse cx="112" cy="446" rx="136" ry="20" fill="#3A2A18" opacity=".2"/>
+    <path d="M10 42h204l18 366c0 20-16 34-36 34H28c-20 0-36-14-36-34L10 42Z" fill="url(#pack)"/>
+    <path d="M10 42h204l-8 54H18L10 42Z" fill="#10271C"/>
+    <rect x="52" y="144" width="120" height="196" rx="10" fill="#F4EDE1"/>
+    <text x="112" y="186" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" letter-spacing="3" font-weight="700" fill="#214536">ASTER</text>
+    <line x1="72" y1="198" x2="152" y2="198" stroke="#C9A77F"/>
+    <text x="112" y="230" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" letter-spacing="2" fill="#B4532B">NO. 04 · ETHIOPIA</text>
+    <text x="112" y="258" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="23" fill="#214536">Guji</text>
+    <text x="112" y="280" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-style="italic" fill="#214536">Natural</text>
+    <g fill="#D9683A">
+      <circle cx="80" cy="310" r="3"/><circle cx="96" cy="310" r="3"/><circle cx="112" cy="310" r="3"/><circle cx="128" cy="310" r="3"/><circle cx="144" cy="310" r="3"/>
+    </g>
+    <text x="112" y="330" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="9" letter-spacing="1.4" fill="#6F6A5A">BLUEBERRY · COCOA · JASMINE</text>
+    <text x="112" y="398" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" letter-spacing="1.8" fill="#D9C5A7">WHOLE BEAN · 340 G</text>
+  </g>
+
+  <!-- Round stamp -->
+  <g transform="translate(1262 222)">
+    <circle r="72" fill="#D9683A"/>
+    <circle r="62" fill="none" stroke="#F9EBDD" stroke-width="1" stroke-dasharray="3 4"/>
+    <text y="-10" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" letter-spacing="2.2" font-weight="700" fill="#FFF6EC">ROASTED</text>
+    <text y="12" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-style="italic" fill="#FFF6EC">weekly</text>
+    <text y="32" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="9" letter-spacing="2" fill="#FFF6EC">EST. 2018</text>
+  </g>
+
+  <!-- Small caption card -->
+  <rect x="856" y="656" width="224" height="84" rx="14" fill="#FBF7EF"/>
+  <text x="878" y="686" font-family="Helvetica, Arial, sans-serif" font-size="10" letter-spacing="1.8" font-weight="700" fill="#B4532B">THIS WEEK'S PICK</text>
+  <text x="878" y="712" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#214536">Guji Natural</text>
+  <text x="878" y="730" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#6A665A">Light roast · $19 / bag</text>
+
+  <!-- Bottom roast menu -->
+  <line x1="64" y1="820" x2="1376" y2="820" stroke="#D5C7B3"/>
+  <text x="64" y="858" font-family="Helvetica, Arial, sans-serif" font-size="11" letter-spacing="2.4" font-weight="700" fill="#8A6B4B">THIS MONTH'S ROASTS</text>
+  <g font-family="Helvetica, Arial, sans-serif">
+    <!-- card 1 -->
+    <rect x="64" y="880" width="414" height="86" rx="12" fill="#FBF7EF" stroke="#DED2BF"/>
+    <rect x="80" y="896" width="54" height="54" rx="10" fill="#D9683A"/>
+    <text x="107" y="930" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#FFF6EC">01</text>
+    <text x="150" y="916" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#214536">The Daily</text>
+    <text x="150" y="938" font-size="12" fill="#6A665A">Chocolate · Toffee · Orange zest</text>
+    <text x="458" y="927" text-anchor="end" font-size="15" font-weight="700" fill="#214536">$17</text>
+    <!-- card 2 -->
+    <rect x="500" y="880" width="414" height="86" rx="12" fill="#FBF7EF" stroke="#DED2BF"/>
+    <rect x="516" y="896" width="54" height="54" rx="10" fill="#D7A04A"/>
+    <text x="543" y="930" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#FFF6EC">02</text>
+    <text x="586" y="916" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#214536">The Bright One</text>
+    <text x="586" y="938" font-size="12" fill="#6A665A">Lemon · Jasmine · Honey</text>
+    <text x="894" y="927" text-anchor="end" font-size="15" font-weight="700" fill="#214536">$19</text>
+    <!-- card 3 -->
+    <rect x="936" y="880" width="418" height="86" rx="12" fill="#FBF7EF" stroke="#DED2BF"/>
+    <rect x="952" y="896" width="54" height="54" rx="10" fill="#214536"/>
+    <text x="979" y="930" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#FFF6EC">03</text>
+    <text x="1022" y="916" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#214536">The Slow One</text>
+    <text x="1022" y="938" font-size="12" fill="#6A665A">Cocoa nib · Fig · Walnut</text>
+    <text x="1334" y="927" text-anchor="end" font-size="15" font-weight="700" fill="#214536">$21</text>
+  </g>
+  <text x="64" y="988" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#8C8677">Aster Coffee Roasters · 214 Alder Street, Portland</text>
+</svg>

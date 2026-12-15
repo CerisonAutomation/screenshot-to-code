@@ -1,0 +1,175 @@
+{
+  "generatedAt": "2026-12-15",
+  "starCountsAsOf": "2026-12-15",
+  "method": "Reviewed each repository's README, license, package metadata and source layout. Stars and license identifiers come from the GitHub REST API on 2026-12-15. No source code, prompts, assets or datasets were copied from any audited repository.",
+  "repos": [
+    {
+      "name": "abi/screenshot-to-code",
+      "url": "https://github.com/abi/screenshot-to-code",
+      "stars": 81797,
+      "license": "MIT",
+      "architecture": "React frontend plus a Python FastAPI backend; WebSocket streaming; Docker setup. Converts screenshots and screen recordings into HTML/Tailwind, React/Tailwind, Vue, Bootstrap, Ionic and SVG. Includes an evaluation harness and iterative edit loop.",
+      "modelApproach": "Hosted multimodal LLMs called through API keys (Anthropic Claude, OpenAI GPT-4o/o-series, Google Gemini), with optional OpenAI-compatible or Ollama endpoints. No in-browser inference.",
+      "strengths": [
+        "Most mature and widely used screenshot-to-code project",
+        "Multi-framework output with iterative edits and video input",
+        "Evaluation tooling and active maintenance"
+      ],
+      "weaknesses": [
+        "Requires a Python backend and paid/hosted API keys",
+        "Screenshots leave the machine on the default path",
+        "Heavy setup, not static or offline"
+      ],
+      "safeToReuse": "yes-with-notice",
+      "reuseDecision": "No code copied. Used only as a product and architecture reference (tabs, preview, edit loop)."
+    },
+    {
+      "name": "wandb/openui",
+      "url": "https://github.com/wandb/openui",
+      "stars": 22973,
+      "license": "Apache-2.0",
+      "architecture": "Python FastAPI server plus a React/Next.js frontend and a component grammar (OpenUI Lang) that renders LLM output as React components. Provider-agnostic LLM configuration.",
+      "modelApproach": "Text prompt to UI via hosted or local LLMs (OpenAI, Ollama, LiteLLM and similar). Not primarily a screenshot-to-code tool.",
+      "strengths": [
+        "Structured UI grammar produces component output instead of free-form HTML",
+        "Provider-agnostic server design"
+      ],
+      "weaknesses": [
+        "Primarily prompt-to-UI, not pixel-accurate screenshot reconstruction",
+        "Python backend and model credentials required",
+        "Not browser-local"
+      ],
+      "safeToReuse": "yes-with-notice",
+      "reuseDecision": "No code copied. Studied the component-grammar idea only."
+    },
+    {
+      "name": "SawyerHood/draw-a-ui",
+      "url": "https://github.com/SawyerHood/draw-a-ui",
+      "stars": 13560,
+      "license": "MIT",
+      "architecture": "Next.js app with a tldraw canvas, API route and sandboxed iframe preview. Turns a drawing or annotated screenshot into HTML with Tailwind, then lets the user request changes in plain English.",
+      "modelApproach": "OpenAI GPT-4o vision through a server route and user API key.",
+      "strengths": [
+        "Very clear sketch-to-UI and iterative-edit flow",
+        "Simple codebase with a live preview"
+      ],
+      "weaknesses": [
+        "Needs a server API route and API key",
+        "Drawing-centric, limited fidelity on dense screenshots",
+        "No local or offline inference"
+      ],
+      "safeToReuse": "yes-with-notice",
+      "reuseDecision": "No code copied. The English edit loop and iframe preview pattern influenced the product design."
+    },
+    {
+      "name": "leigest519/ScreenCoder",
+      "url": "https://github.com/leigest519/ScreenCoder",
+      "stars": 3024,
+      "license": "Apache-2.0",
+      "architecture": "Research multi-agent pipeline: visual grounding (element detection), layout planning and HTML/CSS generation with self-refinement. Python notebooks and evaluation scripts.",
+      "modelApproach": "Hosted multimodal LLMs for grounding and code generation, with optional fine-tuned open models.",
+      "strengths": [
+        "Decomposition improves accuracy on complex, dense screenshots",
+        "Produces editable HTML/CSS and reports benchmark results"
+      ],
+      "weaknesses": [
+        "Multiple model calls add latency and cost",
+        "Requires Python environment and API access",
+        "Not packaged as an end-user app"
+      ],
+      "safeToReuse": "yes-with-notice",
+      "reuseDecision": "No code copied. Grounding-then-generation ideas informed the prompt and architecture notes."
+    },
+    {
+      "name": "mostafasadeghi97/design2code",
+      "url": "https://github.com/mostafasadeghi97/design2code",
+      "stars": 690,
+      "license": "MIT",
+      "architecture": "Research benchmark and model code for design-to-code: screenshot to HTML/CSS with automated evaluation metrics and trained baselines.",
+      "modelApproach": "Fine-tuned/open LLM baselines and hosted API comparisons, evaluated offline in Python.",
+      "strengths": [
+        "Useful evaluation metrics and benchmark framing",
+        "Open code for reproducible comparisons"
+      ],
+      "weaknesses": [
+        "Not a user-facing application",
+        "Training and evaluation need ML infrastructure",
+        "Raw HTML/CSS rather than Tailwind-first output"
+      ],
+      "safeToReuse": "yes-with-notice",
+      "reuseDecision": "No code copied. Metrics ideas referenced for the model-choice notes only."
+    },
+    {
+      "name": "zzlvr/snap-to-code",
+      "url": "https://github.com/zzlvr/snap-to-code",
+      "stars": 1,
+      "license": "MIT",
+      "architecture": "Small React/Next.js tool that turns a screenshot into React + Tailwind + shadcn/ui using a user-supplied vision model.",
+      "modelApproach": "External vision model API with a bring-your-own key.",
+      "strengths": [
+        "Simple, focused prompt and output shape"
+      ],
+      "weaknesses": [
+        "Very low adoption and little verification",
+        "Requires an API key",
+        "Unclear maintenance"
+      ],
+      "safeToReuse": "yes-with-notice",
+      "reuseDecision": "No code copied because of low maturity."
+    },
+    {
+      "name": "emilwallner/Screenshot-to-code",
+      "url": "https://github.com/emilwallner/Screenshot-to-code",
+      "stars": 16539,
+      "license": "NOASSERTION (mixed MIT/Apache-2.0 files reported upstream)",
+      "architecture": "Educational machine-learning project: image captioning CNN plus transformer decoder trained on Bootstrap websites to emit HTML. Notebooks and legacy training scripts.",
+      "modelApproach": "Custom small neural network trained from scratch; not a modern VLM.",
+      "strengths": [
+        "Classic explainer for image-to-markup sequence models"
+      ],
+      "weaknesses": [
+        "Outdated and toy output quality",
+        "Requires training infrastructure",
+        "License is not machine-verifiable as a single permissive license"
+      ],
+      "safeToReuse": "no",
+      "reuseDecision": "Excluded from reuse because the repository license is NOASSERTION and file-level terms differ. Read-only historical reference."
+    }
+  ],
+  "excluded": [
+    {
+      "name": "bravekingzhang/gpt-frontend-code-gen",
+      "url": "https://github.com/bravekingzhang/gpt-frontend-code-gen",
+      "stars": 299,
+      "license": "None detected by GitHub (upstream terms reported as CC BY-NC-ND)",
+      "reason": "Non-commercial/no-derivatives terms or no license; excluded from reuse."
+    },
+    {
+      "name": "blue-idea/liorui",
+      "url": "https://github.com/blue-idea/liorui",
+      "stars": 123,
+      "license": "NOASSERTION (custom EULA)",
+      "reason": "Custom EULA is not a permissive open-source license; excluded."
+    },
+    {
+      "name": "lutfi-haslab/hascode-ui",
+      "url": "https://github.com/lutfi-haslab/hascode-ui",
+      "stars": 8,
+      "license": "AGPL-3.0",
+      "reason": "AGPL-3.0 is excluded by project policy."
+    },
+    {
+      "name": "schech1/Screen2Code",
+      "url": "https://github.com/schech1/Screen2Code",
+      "stars": 0,
+      "license": "GPL-3.0",
+      "reason": "GPL-3.0 is excluded by project policy and the repository is not a strong reference."
+    }
+  ],
+  "searchNotes": [
+    "frontend-coder: no canonical, strong repository with that exact name was found; results were unrelated projects.",
+    "html-generator: no strong screenshot-to-code repository was found under that name.",
+    "Screen2Code: only small or GPL-licensed repositories were found; none were reused.",
+    "v0-style clones: the notable ones found (hascode-ui, liorui) use AGPL-3.0 or a custom EULA and are excluded."
+  ]
+}
