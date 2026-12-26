@@ -121,23 +121,11 @@ npm run s2c -- generate ./shot.png --endpoint ... --model ... \
 
 `generate` writes `index.html` (standalone HTML + Tailwind) and `generated.tsx` (React + Tailwind) unless `--out` names a specific file. `--json` prints machine-readable output. `--api-key` defaults to `OPENAI_API_KEY`.
 
-## Repository audit
+## Research and provenance
 
-Audit date: 2026-12-15. Licences and stars came from the GitHub REST API. **No code, prompts, assets or datasets were copied from any audited repository.** Only the MIT-licensed Feather Icons GitHub mark path is reused, with its notice in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+This implementation was informed by a dated review of screenshot-to-code and multimodal UI-generation projects. The [repository audit](docs/REPO_AUDIT.md) records the approach, licence decisions, source references and exclusions; [machine-readable data](docs/repo-audit.json) contains the original historical snapshot, including star counts as of 15 December 2026. Those counts are not current rankings.
 
-| Repository | Licence | Stars | Model approach | Decision |
-| --- | --- | ---: | --- | --- |
-| [abi/screenshot-to-code](https://github.com/abi/screenshot-to-code) | MIT | 81,797 | Hosted multimodal LLMs (Claude, GPT-4o/o-series, Gemini) via API | Reference only; no code copied |
-| [wandb/openui](https://github.com/wandb/openui) | Apache-2.0 | 22,973 | Text prompt to UI with hosted/local LLMs | Reference only |
-| [SawyerHood/draw-a-ui](https://github.com/SawyerHood/draw-a-ui) | MIT | 13,560 | GPT-4o vision with user API key | Reference only |
-| [leigest519/ScreenCoder](https://github.com/leigest519/ScreenCoder) | Apache-2.0 | 3,024 | Research multi-agent screenshot grounding and generation | Reference only |
-| [mostafasadeghi97/design2code](https://github.com/mostafasadeghi97/design2code) | MIT | 690 | Research benchmark and fine-tuned baselines | Reference only |
-| [zzlvr/snap-to-code](https://github.com/zzlvr/snap-to-code) | MIT | 1 | Bring-your-own vision API, shadcn-oriented | Reference only |
-| [emilwallner/Screenshot-to-code](https://github.com/emilwallner/Screenshot-to-code) | NOASSERTION | 16,539 | Trained CNN + transformer on Bootstrap sites | **Excluded** (unclear licence) |
-
-Excluded from reuse: `bravekingzhang/gpt-frontend-code-gen` (no licence / reported CC BY-NC-ND), `blue-idea/liorui` (custom EULA), `lutfi-haslab/hascode-ui` (AGPL-3.0), `schech1/Screen2Code` (GPL-3.0). No strong canonical match was found for `frontend-coder`, `html-generator`, `Screen2Code` or "v0-style clones".
-
-Strengths, weaknesses, architecture notes and the full table: [docs/REPO_AUDIT.md](docs/REPO_AUDIT.md). Machine-readable data: [docs/repo-audit.json](docs/repo-audit.json).
+According to the recorded project provenance, no code, prompts, assets or datasets were copied from the audited projects other than the MIT-licensed Feather Icons GitHub mark path, documented in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Model weights and external runtimes have their own licensing terms; this repository's MIT licence does not relicense them.
 
 ## Verification
 
