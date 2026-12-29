@@ -14,18 +14,18 @@ _The result screenshot shows a real generation from the local `LFM2.5-VL-450M` m
 - **Fully local by default** — `@huggingface/transformers` 4.3.2 runs `LiquidAI/LFM2.5-VL-450M-ONNX` inside a Web Worker. WebGPU is tried first; if it fails at runtime, the app retries once in a fresh WASM-only worker and tells you why. No API key needed.
 - **Honest progress and errors** — per-file download counts, bytes, percentage, GPU/WASM status, cache notices and clear failure messages. Inference runs off the main thread so the page stays responsive.
 - **Two output tabs** — React + Tailwind (download as `.tsx`) and HTML + Tailwind, each with copy and download.
-- **Live sandboxed preview** — `sandbox="allow-scripts allow-forms allow-modals"` iframe with a desktop/mobile toggle.
+- **Live sandboxed preview** — `sandbox="allow-scripts allow-forms allow-modals"` iframe with a desktop/mobile toggle. The sandbox is not a network-isolation boundary; generated markup can still reference external assets or form destinations. Treat the output as untrusted until reviewed.
 - **Iterative English edits** — after the first draft, ask for changes such as "make the button bigger" or "use a dark theme". Each successful edit becomes a new draft and history version.
-- **Local history** — drafts and thumbnails live in IndexedDB/localStorage in your browser; nothing is uploaded.
+- **Local history** — drafts and thumbnails live in IndexedDB/localStorage in your browser. The optional hosted generation mode sends the screenshot and prompt to your configured provider.
 - **Optional advanced endpoint** — an off-by-default OpenAI-compatible endpoint for people who want a stronger hosted model. Never required, disabled until you configure it.
 - **CLI** — `audit`, `models` and `generate` commands for the same workflow from a terminal.
 
 ## Quick start
 
-Requires **Node.js 20.9 or newer**.
+Requires **Node.js 22.22.2+, 24.15+ or 26+** (the locked test tooling requires a newer runtime than Next.js itself). Node.js 26.15.1 is the pinned CI runtime.
 
 ```bash
-npm install
+npm ci
 npm run dev
 # open http://localhost:3000
 ```
@@ -39,7 +39,7 @@ npm run start
 
 The first local generation downloads about **770 MiB** of quantized weights from Hugging Face plus the ONNX Runtime WASM runtime from jsDelivr. The browser caches files it can; large caches can be evicted under storage pressure and re-downloaded. Use a Chromium-based browser with WebGPU for the fastest path. The WASM fallback works without WebGPU but is slow (about 1–2 tokens per second on the test machine).
 
-`npm install` runs `scripts/patch-transformers.mjs`. See [Upstream workarounds](#upstream-workarounds) for what it changes locally.
+The normal `npm ci`/`npm install` runs `scripts/patch-transformers.mjs`. See [Upstream workarounds](#upstream-workarounds) for what it changes locally.
 
 ## Model
 
@@ -129,6 +129,21 @@ According to the recorded project provenance, no code, prompts, assets or datase
 
 ## Verification
 
+### Reproducible checks
+
+The [quality workflow](.github/workflows/quality.yml) runs on pushes and pull requests to `main` and on manual dispatch, using a standard Linux runner with read-only repository permissions. Reproduce its synthetic checks locally:
+
+```bash
+npm ci --ignore-scripts --no-audit --no-fund
+npm run typecheck
+npm run lint
+npm test -- --maxWorkers=1
+```
+
+These checks deliberately skip dependency lifecycle scripts, model loading, real provider requests, deployment and production builds. They cover HTML extraction/sanitization, TSX conversion, prompts, local history, utility functions and remote-request construction with mock `fetch` responses. A clean locked install on macOS ARM64 with Node 26.15.1/npm 11.21.3 passed lint, strict type checking, and all 53 tests across seven files on 29 December 2026. A hosted run remains to be verified; this is not browser-inference or production security certification. Use the normal install and build commands above for application execution.
+
+### Historical development results
+
 Run on 2026-12-15 in the development environment:
 
 | Check | Result |
@@ -187,7 +202,7 @@ npm run build
 npm run start          # behind any HTTPS reverse proxy
 ```
 
-HTTPS is required for WebGPU (and clipboard access). The server only serves static pages and assets; it never receives screenshots or prompts. The browser needs network access to `huggingface.co` (weights) and `cdn.jsdelivr.net` (ONNX Runtime runtime) on first run.
+HTTPS is required for WebGPU (and clipboard access). The application server only serves static pages and assets; in default local mode it does not receive screenshots or prompts. If remote generation is enabled, the configured provider receives the input. The browser needs network access to `huggingface.co` (weights) and `cdn.jsdelivr.net` (ONNX Runtime runtime) on first run.
 
 ### Cloudflare Workers with OpenNext
 
